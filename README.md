@@ -4,7 +4,7 @@ Submitted by: **Mohamed Taha**
 
 About this web app: **Crud App makes cards of content creators with their respective social media links**
 
-Time spent: **👉🏿 X** hours
+Time spent: **a lot of** hours
 
 ## Required Features
 
